@@ -1,0 +1,5 @@
+Clean-copy test 2026-12-26: copied publish-777 to /tmp/clean777 (no binary),
+gcc -O2 -o code/solve777 code/solve777.c, spot checks identical:
+solve777 5 16 0 -> c(5,16)=78; solve777 6 12 57 -> no family beats 57.
+verify777.py PASS (families, brute c(5,m) m<=8, negative control).
+Full driver not rerun in clean copy; spot+verify PASS.

@@ -1,0 +1,3 @@
+families OK; brute-force exact agreement c(5,m) m<=8 OK
+negative control OK (tampered value rejected)
+ALL CHECKS PASS
